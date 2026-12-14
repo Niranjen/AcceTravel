@@ -387,7 +387,11 @@ Users should independently verify critical accessibility requirements before tra
 
 ## Licence
 
-Refer to the repository's `LICENSE` file, if provided, for applicable permissions and conditions.
+All rights reserved by the respective copyright holders.
+
+Reproduction, modification, redistribution or commercial use beyond the permissions provided by applicable law and GitHub's Terms of Service requires prior written permission from the relevant copyright holders.
+
+Third-party frameworks, libraries, APIs and datasets remain subject to their respective licences and terms of use.
 
 ---
 
