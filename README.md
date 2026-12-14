@@ -383,7 +383,8 @@ All third-party services and datasets remain subject to their respective licence
 
 Accessibility App provides supplementary journey-planning and accessibility information. It does not guarantee that a particular route, location or transport service meets every individual's accessibility requirements.
 
-Users should independently verify critical accessibility requirements before travelling.
+Users should independently verify critical accessibility requirements before travelling. 
+Contributions are welcome
 
 ## Licence
 
